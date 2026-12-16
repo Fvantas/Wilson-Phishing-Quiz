@@ -22,8 +22,9 @@ with tab1:
     flags = 0
     detected = []
 
-    subject = st.text_input("Email Subject")
-    body = st.text_area("Email Body")
+    subject = st.text_input("Email Subject", placeholder="e.g., URGENT: Action Required on Your Account")
+    body = st.text_area("Email Body", placeholder="Paste the suspicious email message here...", height=160)
+
 
     if st.button("Analyze", type="primary"):
         if not subject.strip() and not body.strip():
