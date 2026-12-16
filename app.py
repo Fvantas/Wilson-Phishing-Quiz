@@ -98,4 +98,4 @@ with tab2:
 
 st.divider()
 
-st.caption("Built by Fvantas. | v1.1")
+st.caption("Built by [Fvantas](https://github.com/Fvantas). | v1.1")
