@@ -16,7 +16,7 @@ with st.expander("**Disclaimer** - What YOU Should Know"):
 
 st.divider()
 
-tab1, tab2 = st.tabs(["📧 Email Analyzer", "🔗 Link Risk Inspector"])
+tab1, tab2 = st.tabs(["Email Analyzer", "Link Risk Inspector"])
 
 with tab1:
     flags = 0
