@@ -2,7 +2,7 @@ import streamlit as st
 from phrases import urgency_phrases, threat_phrases, generic_greetings, bait_phrases, suspicious_subjects, url_shorteners, risky_tlds
 from urllib.parse import urlparse
 
-st.set_page_config(page_title="Phishing Risk Analyzer", page_icon="🛡️", layout="centered")
+st.set_page_config(page_title="Phishing Risk Analyzer", layout="centered")
 
 st.title("Phishing Emails and Link Risk Analyzer")
 st.caption("A practical, preliminary security tool designed to spot common phishing tactics.")
