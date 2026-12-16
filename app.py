@@ -16,7 +16,7 @@ with st.expander("**Disclaimer** - What YOU Should Know"):
 
 st.divider()
 
-tab1, tab2 = st.tabs(["Email Analyzer", "Link Risk Inspector"])
+tab1, tab2, tab3 = st.tabs(["Email Analyzer", "Link Risk Inspector", "About"])
 
 with tab1:
     flags = 0
@@ -95,6 +95,21 @@ with tab2:
 
             for item in link_detected:
                 st.warning(item)
+
+
+with tab3:
+    st.subheader("Why I Built This")
+    st.write(
+        "After observing compromised accounts happen from common phishing scams inside my school, "
+        "I built a preliminary screening tool "
+        "designed to help students AND staff spot these red flags before clicking malicious links and entering sensitive information."
+    )
+
+    st.subheader("About the Developer")
+    st.write(
+        "Built by **Cayden Battle** (Class of 2028) — Python Programmer (PCEP Certified) "
+        "and aspiring cybersecurity leader."
+    )
 
 
 st.divider()
