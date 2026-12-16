@@ -14,6 +14,8 @@ with st.expander("**Disclaimer** - What YOU Should Know"):
     * **Always Verify** - Always verify suspicious messages through an official website or contact your IT department directly.
     """)
 
+st.divider()
+
 tab1, tab2 = st.tabs(["📧 Email Analyzer", "🔗 Link Risk Inspector"])
 
 with tab1:
@@ -23,7 +25,7 @@ with tab1:
     subject = st.text_input("Email Subject")
     body = st.text_area("Email Body")
 
-    if st.button("Analyze"):
+    if st.button("Analyze", type="primary"):
         if not subject.strip() and not body.strip():
             st.warning("Please enter an email subject or body to analyze.")
         else:
@@ -61,7 +63,7 @@ with tab1:
 with tab2:
     
     url = st.text_input("Suspicious Link / URL", placeholder="e.g., http://please-verify.xyz")
-    if st.button("Analyze Link"):
+    if st.button("Analyze Link", type="primary"):
         if not url.strip():
             st.warning("Please enter a URL.")
         else:
