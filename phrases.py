@@ -56,3 +56,21 @@ suspicious_subjects = [
     "it helpdesk",
     "mailbox full",
 ]
+
+url_shorteners = [
+    "bit.ly",
+    "tinyurl.com",
+    "t.co",
+    "rb.gy",
+    "is.gd",
+    "ow.ly",
+]
+
+risky_tlds = [
+    ".xyz",
+    ".top",
+    ".click",
+    ".tk",
+    ".gq",
+    ".zip",
+]
