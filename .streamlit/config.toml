@@ -2,4 +2,4 @@
 base = "dark"
 primaryColor = "#00C896"
 secondaryBackgroundColor = "#161B22"
-font = "monospace"
+font = "sans serif"
