@@ -94,3 +94,8 @@ with tab2:
 
             for item in link_detected:
                 st.warning(item)
+
+
+st.divider()
+
+st.caption("Built by Fvantas. | v1.1")
